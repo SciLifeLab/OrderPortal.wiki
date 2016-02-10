@@ -19,8 +19,8 @@
     > `$ python load_accounts.py`
 
 6. Load the orders from the old portal.
-   1. Login to portal, create the form, and load the form JSON file
-   2. Load the orders
+   1. Login to portal, create the form, and load the form JSON file.
+   2. Load the orders.
 
         > `$ cd orderportal/ngi`  
         > `$ python load_orders.py`
