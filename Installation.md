@@ -10,8 +10,8 @@
 4. Initialize the database
 
    > `$ cd orderportal/scripts`
->    `$ python init_database.py`
->    `$ python create_admin.py`
+   > `$ python init_database.py`
+   > `$ python create_admin.py`
 
 5. Load accounts from the old portal
 
