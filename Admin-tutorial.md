@@ -1,4 +1,5 @@
-The admin will have to prepare a form if for the end-user to be able to prepare an order.
+The admin will have to prepare a form for the end-user to be able to prepare an order.
+
 Like this:
 
 - Go to the [forms list page](/forms).
