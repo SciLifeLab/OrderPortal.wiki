@@ -8,8 +8,7 @@
    1. Create the database within CouchDB to hold the data, e.g. ```orderportal_ngi```
    2. If required, set account name and password for the CouchDB account to use. The configuration file must contain this information.
 4. Initialize the database
-
-    $ cd orderportal/scripts
+$ cd orderportal/scripts
     $ python init_database.py
     $ python create_admin.py
 
