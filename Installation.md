@@ -8,18 +8,19 @@
    1. Create the database within CouchDB to hold the data, e.g. ```orderportal_ngi```
    2. If required, set account name and password for the CouchDB account to use. The configuration file must contain this information.
 4. Initialize the database
-$ cd orderportal/scripts
-    $ python init_database.py
-    $ python create_admin.py
+
+   `$ cd orderportal/scripts`
+   `$ python init_database.py`
+   `$ python create_admin.py`
 
 5. Load accounts from the old portal
 
-    $ cd orderportal/ngi
-    $ python load_accounts.py
+    `$ cd orderportal/ngi`
+    `$ python load_accounts.py`
 
 6. Load the orders from the old portal
    1. Login to portal, create the form, and load the form JSON file
    2. Load the orders
 
-        $ cd orderportal/ngi
-        $ python load_orders.py
+        `$ cd orderportal/ngi`
+        `$ python load_orders.py`
