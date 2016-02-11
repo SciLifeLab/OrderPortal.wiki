@@ -1,1 +1,1 @@
-Welcome to the OrderPortal wiki, which contains the current documentation.
+This wiki contains the tutorials and documentation for the OrderPortal system.
