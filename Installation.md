@@ -24,6 +24,6 @@
    3. Load the current status from Clarity LIMS.
 
     > `$ cd orderportal/ngi`  
-    > `$ python load_orders.py`
+    > `$ python load_orders.py`  
     > `$ python load_clarity_projects.py`
 
