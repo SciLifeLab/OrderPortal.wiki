@@ -6,7 +6,7 @@ All texts are formatted using Markdown before displayed, which allows including 
 
 The texts are as follows:
 
-* contact: The content of the `/contact` page. Should contain contact information for the facility.
+* *contact*: The content of the `/contact` page. Should contain contact information for the facility.
 * footer: The content of the bottom section of the home page. Often used for general information about the portal and facility.
 * header: The content of the header section of the home page. Often used for a brief description of the portal, and/or status messages or news of general interest.
 * help_datatypes: Text for the pop-up help window explaining which datatypes are available for form fields.
