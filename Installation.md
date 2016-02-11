@@ -20,10 +20,9 @@
 
 6. Load the orders from the old portal.
    1. Login to portal, create the form, and load the form JSON file.
-   2. Load the orders.
-
+   2. Load the orders.  
         > `$ cd orderportal/ngi`  
         > `$ python load_orders.py`
-   3. Load the current status from Clarity LIMS.
+   3. Load the current status from Clarity LIMS.  
         > `$ python load_clarity_projects.py`
 
