@@ -1,5 +1,5 @@
 * [Home](/pekrau/OrderPortal/wiki)
-* [Installation](/pekrau/OrderPortal/wiki/Installation)
+* [Installation](Installation)
 * [Tutorial](Tutorial)
     * [Admin tutorial](Admin-tutorial)
 * [Documentation](Documentation)
