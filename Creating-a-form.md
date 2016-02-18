@@ -1,3 +1,5 @@
+<i>Back to [Admin tutorial](Admin-tutorial)</i>
+
 The admin will have to prepare a form for the end-user to be able to prepare an order.
 
 Like this:
